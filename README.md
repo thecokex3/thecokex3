@@ -86,7 +86,7 @@ Plataforma de comercio electrónico de componentes computacionales con gestión 
 
 **Tecnologías:** Python, Django, JavaScript, Bootstrap, PostgreSQL, Ollama Cloud, Railway y Cloudflare R2.
 
-[Ver repositorio del proyecto](https://github.com/YuukiS3r114/Proyecto-HardWareHouse)
+[Ver repositorio del proyecto](https://github.com/YuukiS3rl14/Proyecto-HardWareHouse)
 
 ---
 
