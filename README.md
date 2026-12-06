@@ -56,9 +56,19 @@ participar en proyectos y adquirir experiencia profesional.
 ## Proyectos académicos destacados
 
 ### HardwareHouse — Proyecto de título
+
+Proyecto desarrollado en equipo como parte de la
+carrera de Ingeniería en Informática en INACAP.
+
 Plataforma de comercio electrónico de componentes
 computacionales con gestión de inventario, pedidos,
-pagos en línea y armado asistido por inteligencia artificial.
+pagos en línea y armado asistido por inteligencia
+artificial.
+
+**Tecnologías:** Python, Django, JavaScript, Bootstrap,
+PostgreSQL, Railway y Cloudflare R2.
+
+[Ver repositorio del proyecto](https://github.com/YuukiS3rl14/Proyecto-HardWareHouse)
 
 ### SMCF — NUAM
 Sistema de gestión de información financiera con
